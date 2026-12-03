@@ -1,6 +1,8 @@
 # IT general controls testing
 
-Portfolio project for Jabil’s IT Compliance Specialist I role. The workbook covers 10 controls across access, change management, backup, patching, and logging. It records eight manual operating tests with fictional evidence and two automated checks on one Ubuntu VM. The Design walkthrough tab records the assessment of all 10 fictional control specifications.
+An IT audit case study by Claire Torrez, a cybersecurity advisory consultant focused on GRC engineering, cloud compliance, and control testing. The workbook covers 10 controls across access, change management, backup, patching, and logging. It records eight manual operating tests with fictional evidence and two automated checks on one Ubuntu VM. The Design walkthrough tab records the assessment of all 10 fictional control specifications.
+
+## Review the workpapers
 
 - [Testing workbook](itgc-testing-workbook.xlsx)
 - [Access removal workpaper](workpapers/AC-01-access-removal.md) based on fictional records
@@ -13,7 +15,7 @@ Portfolio project for Jabil’s IT Compliance Specialist I role. The workbook co
 
 From the repository root, run `python3 evaluate_linux.py`. The script reads the saved Ubuntu output and writes `evidence/linux/results.csv`. The baseline run found 93 pending standard security updates and a missing, inactive auditd service unit.
 
-## Production changes
+## Applying the approach in production
 
 Collect evidence across the asset inventory on a schedule. Use release and installation dates to test patch deadlines. Assign exception approval and finding closure to an independent reviewer.
 
