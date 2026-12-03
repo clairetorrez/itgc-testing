@@ -1,9 +1,10 @@
 # IT general controls testing
 
-Portfolio project for Jabil’s IT Compliance Specialist I role. The workbook defines design and operating tests for 10 controls across access, change management, backup, patching, and logging.
+Portfolio project for Jabil’s IT Compliance Specialist I role. The workbook covers 10 controls across access, change management, backup, patching, and logging. It records eight manual operating tests with fictional evidence and two automated checks on one Ubuntu VM. Design procedures are documented in the workbook.
 
 - [Testing workbook](itgc-testing-workbook.xlsx)
 - [Access removal workpaper](workpapers/AC-01-access-removal.md) based on fictional records
+- [Fictional manual test records](evidence/fictional/manual-test-records.md) support the other seven manual results.
 - [Linux evidence and results](evidence/linux/) from one Ubuntu 24.04 lab VM. Includes the raw Ubuntu command outputs and an excerpt of the Lynis report with the relevant fields
 - [Findings log](workpapers/findings.csv) and [exception request](workpapers/EX-01-audit-logging.md)
 
