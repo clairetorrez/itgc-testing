@@ -8,12 +8,7 @@ September 30, 2026 finance privileged-account export shows PA-01 and PA-02. On S
 
 ## CM-01
 
-November finance production deployment log contains two standard deployments. The change register lists the release approver as authorized for both tickets. All times below are UTC in November 2026.
-
-| Deployment | Ticket | Test evidence | Approved | Deployed |
-| --- | --- | --- | --- | --- |
-| D-04 | CH-14 | QA-14 passed Nov 9 | Nov 10 13:00 | Nov 10 15:00 |
-| D-05 | CH-15 | QA-15 passed Nov 16 | Nov 17 14:00 | Nov 17 18:00 |
+See the [production change workpaper](../../workpapers/CM-01-standard-changes.md) for the deployment log, ticket extracts, and sample results.
 
 ## CM-02
 

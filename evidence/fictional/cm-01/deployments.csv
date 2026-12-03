@@ -1,0 +1,4 @@
+deployment_id,ticket_id,change_type,environment,deployed_at_utc
+D-04,CH-14,Standard,Finance production,2026-11-10T15:00:00Z
+D-05,CH-15,Standard,Finance production,2026-11-17T18:00:00Z
+D-06,CH-16,Emergency,Finance production,2026-11-16T14:00:00Z
