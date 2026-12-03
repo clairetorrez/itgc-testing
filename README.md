@@ -1,6 +1,6 @@
 # IT general controls testing
 
-An IT audit case study by Claire Torrez, a cybersecurity advisory consultant focused on GRC engineering, cloud compliance, and control testing. The workbook covers 10 controls across access, change management, backup, patching, and logging. It records eight manual operating tests with fictional evidence and two automated checks on one Ubuntu VM. The Design walkthrough tab records the assessment of all 10 fictional control specifications.
+The workbook covers 10 controls across access, change management, backup, patching, and logging. It records eight manual operating tests with fictional evidence and two automated checks on one Ubuntu VM. The Design walkthrough tab records the assessment of all 10 fictional control specifications.
 
 ## Review the workpapers
 
