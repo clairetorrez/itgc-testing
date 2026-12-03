@@ -1,0 +1,3 @@
+control_id,result,observation,evidence
+PM-01,Fail,93 pending security updates.,patch-status.txt
+LG-01,Fail,auditd service unit is missing and inactive.,auditd-status.txt

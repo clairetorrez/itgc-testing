@@ -1,0 +1,4 @@
+finding_id,control_id,result,issue,evidence
+F-01,AC-01,Fail,Finance application access was disabled 2 hours late,F-01-late-access-removal.md
+F-02,PM-01,Fail,Ubuntu reported 93 pending standard security updates,../evidence/linux/patch-status.txt
+F-03,LG-01,Fail,The auditd service unit was missing and inactive,../evidence/linux/auditd-status.txt
